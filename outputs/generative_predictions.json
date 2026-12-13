@@ -1,0 +1,107 @@
+[
+    {
+        "id": "q_0",
+        "question": "Who gave their name to Normandy in the 1000's and 1100's",
+        "context": "The Normans (Norman: Nourmands; French: Normands; Latin: Normanni) were the people who in the 10th and 11th centuries gave their name to Normandy, a region in France. They were descended from Norse (\"Norman\" comes from \"Norseman\") raiders and pirates from Denmark, Iceland and Norway who, under their leader Rollo, agreed to swear fealty to King Charles III of West Francia. Through generations of assimilation and mixing with the native Frankish and Roman-Gaulish populations, their descendants would gradually merge with the Carolingian-based cultures of West Francia. The distinct cultural and ethnic identity of the Normans emerged initially in the first half of the 10th century, and it continued to evolve over the succeeding centuries.",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "generated_answer": "The Normans"
+    },
+    {
+        "id": "q_1",
+        "question": "Who did the Normans team up with in Anatolia?",
+        "context": "Some Normans joined Turkish forces to aid in the destruction of the Armenians vassal-states of Sassoun and Taron in far eastern Anatolia. Later, many took up service with the Armenian state further south in Cilicia and the Taurus Mountains. A Norman named Oursel led a force of \"Franks\" into the upper Euphrates valley in northern Syria. From 1073 to 1074, 8,000 of the 20,000 troops of the Armenian general Philaretus Brachamius were Normans\u2014formerly of Oursel\u2014led by Raimbaud. They even lent their ethnicity to the name of their castle: Afranji, meaning \"Franks.\" The known trade between Amalfi and Antioch and between Bari and Tarsus may be related to the presence of Italo-Normans in those cities while Amalfi and Bari were under Norman rule in Italy.",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Turkish forces",
+            "Turkish forces",
+            "Turkish forces"
+        ],
+        "generated_answer": "Turkish forces"
+    },
+    {
+        "id": "q_2",
+        "question": "When did Robert Crispin go up against the Turks?",
+        "context": "One of the first Norman mercenaries to serve as a Byzantine general was Herv\u00e9 in the 1050s. By then however, there were already Norman mercenaries serving as far away as Trebizond and Georgia. They were based at Malatya and Edessa, under the Byzantine duke of Antioch, Isaac Komnenos. In the 1060s, Robert Crispin led the Normans of Edessa against the Turks. Roussel de Bailleul even tried to carve out an independent state in Asia Minor with support from the local population, but he was stopped by the Byzantine general Alexius Komnenos.",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "1060s",
+            "In the 1060s",
+            "In the 1060s"
+        ],
+        "generated_answer": "In the 1060s."
+    },
+    {
+        "id": "q_3",
+        "question": "Who did Rollo sign the treaty of Saint-Clair-sur-Epte with?",
+        "context": "In the course of the 10th century, the initially destructive incursions of Norse war bands into the rivers of France evolved into more permanent encampments that included local women and personal property. The Duchy of Normandy, which began in 911 as a fiefdom, was established by the treaty of Saint-Clair-sur-Epte between King Charles III of West Francia and the famed Viking ruler Rollo, and was situated in the former Frankish kingdom of Neustria. The treaty offered Rollo and his men the French lands between the river Epte and the Atlantic coast in exchange for their protection against further Viking incursions. The area corresponded to the northern part of present-day Upper Normandy down to the river Seine, but the Duchy would eventually extend west beyond the Seine. The territory was roughly equivalent to the old province of Rouen, and reproduced the Roman administrative structure of Gallia Lugdunensis II (part of the former Gallia Lugdunensis).",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "King Charles III",
+            "King Charles III",
+            "King Charles III"
+        ],
+        "generated_answer": "King Charles III of West Francia"
+    },
+    {
+        "id": "q_4",
+        "question": "What century did the Normans first gain their separate identity?",
+        "context": "The Normans (Norman: Nourmands; French: Normands; Latin: Normanni) were the people who in the 10th and 11th centuries gave their name to Normandy, a region in France. They were descended from Norse (\"Norman\" comes from \"Norseman\") raiders and pirates from Denmark, Iceland and Norway who, under their leader Rollo, agreed to swear fealty to King Charles III of West Francia. Through generations of assimilation and mixing with the native Frankish and Roman-Gaulish populations, their descendants would gradually merge with the Carolingian-based cultures of West Francia. The distinct cultural and ethnic identity of the Normans emerged initially in the first half of the 10th century, and it continued to evolve over the succeeding centuries.",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "10th century",
+            "the first half of the 10th century",
+            "10th",
+            "10th"
+        ],
+        "generated_answer": "The 10th century."
+    },
+    {
+        "id": "q_5",
+        "question": "Who adopted the fuedel doctrines of the Normans?",
+        "context": "The Normans thereafter adopted the growing feudal doctrines of the rest of France, and worked them into a functional hierarchical system in both Normandy and in England. The new Norman rulers were culturally and ethnically distinct from the old French aristocracy, most of whom traced their lineage to Franks of the Carolingian dynasty. Most Norman knights remained poor and land-hungry, and by 1066 Normandy had been exporting fighting horsemen for more than a generation. Many Normans of Italy, France and England eventually served as avid Crusaders under the Italo-Norman prince Bohemund I and the Anglo-Norman king Richard the Lion-Heart.",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "generated_answer": "Unanswerable"
+    },
+    {
+        "id": "q_6",
+        "question": "What is France a region of?",
+        "context": "The Normans (Norman: Nourmands; French: Normands; Latin: Normanni) were the people who in the 10th and 11th centuries gave their name to Normandy, a region in France. They were descended from Norse (\"Norman\" comes from \"Norseman\") raiders and pirates from Denmark, Iceland and Norway who, under their leader Rollo, agreed to swear fealty to King Charles III of West Francia. Through generations of assimilation and mixing with the native Frankish and Roman-Gaulish populations, their descendants would gradually merge with the Carolingian-based cultures of West Francia. The distinct cultural and ethnic identity of the Normans emerged initially in the first half of the 10th century, and it continued to evolve over the succeeding centuries.",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "generated_answer": "Unanswerable"
+    },
+    {
+        "id": "q_7",
+        "question": "When was the Latin version of the word Norman first recorded?",
+        "context": "The English name \"Normans\" comes from the French words Normans/Normanz, plural of Normant, modern French normand, which is itself borrowed from Old Low Franconian Nortmann \"Northman\" or directly from Old Norse Nor\u00f0ma\u00f0r, Latinized variously as Nortmannus, Normannus, or Nordmannus (recorded in Medieval Latin, 9th century) to mean \"Norseman, Viking\".",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "9th century",
+            "9th century",
+            "9th century"
+        ],
+        "generated_answer": "The Latin version of the word Norman was first recorded in the 9th century."
+    },
+    {
+        "id": "q_8",
+        "question": "What type of major impact did the Norman dynasty have on modern Europe?",
+        "context": "The Norman dynasty had a major political, cultural and military impact on medieval Europe and even the Near East. The Normans were famed for their martial spirit and eventually for their Christian piety, becoming exponents of the Catholic orthodoxy into which they assimilated. They adopted the Gallo-Romance language of the Frankish land they settled, their dialect becoming known as Norman, Normaund or Norman French, an important literary language. The Duchy of Normandy, which they formed by treaty with the French crown, was a great fief of medieval France, and under Richard I of Normandy was forged into a cohesive and formidable principality in feudal tenure. The Normans are noted both for their culture, such as their unique Romanesque architecture and musical traditions, and for their significant military accomplishments and innovations. Norman adventurers founded the Kingdom of Sicily under Roger II after conquering southern Italy on the Saracens and Byzantines, and an expedition on behalf of their duke, William the Conqueror, led to the Norman conquest of England at the Battle of Hastings in 1066. Norman cultural and military influence spread from these new European centres to the Crusader states of the Near East, where their prince Bohemond I founded the Principality of Antioch in the Levant, to Scotland and Wales in Great Britain, to Ireland, and to the coasts of north Africa and the Canary Islands.",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "generated_answer": "Unanswerable"
+    },
+    {
+        "id": "q_9",
+        "question": "What was one of the Norman's major exports?",
+        "context": "The Normans thereafter adopted the growing feudal doctrines of the rest of France, and worked them into a functional hierarchical system in both Normandy and in England. The new Norman rulers were culturally and ethnically distinct from the old French aristocracy, most of whom traced their lineage to Franks of the Carolingian dynasty. Most Norman knights remained poor and land-hungry, and by 1066 Normandy had been exporting fighting horsemen for more than a generation. Many Normans of Italy, France and England eventually served as avid Crusaders under the Italo-Norman prince Bohemund I and the Anglo-Norman king Richard the Lion-Heart.",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "fighting horsemen",
+            "fighting horsemen",
+            "fighting horsemen"
+        ],
+        "generated_answer": "Fighting horsemen"
+    }
+]

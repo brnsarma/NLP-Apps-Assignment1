@@ -1,0 +1,1807 @@
+[
+    {
+        "id": "q_0",
+        "question": "Who gave their name to Normandy in the 1000's and 1100's",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.9693
+            },
+            {
+                "rank": 2,
+                "answer": "The Normans",
+                "confidence": 0.0002
+            },
+            {
+                "rank": 3,
+                "answer": "Normans",
+                "confidence": 0.0
+            },
+            {
+                "rank": 4,
+                "answer": "The Normans (Norman: Nourmands",
+                "confidence": 0.0
+            },
+            {
+                "rank": 5,
+                "answer": "Normans (Norman: Nourmands",
+                "confidence": 0.0
+            }
+        ]
+    },
+    {
+        "id": "q_1",
+        "question": "Who did the Normans team up with in Anatolia?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Turkish forces",
+            "Turkish forces",
+            "Turkish forces"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Turkish",
+                "confidence": 0.2414
+            },
+            {
+                "rank": 2,
+                "answer": "Turkish forces",
+                "confidence": 0.2166
+            },
+            {
+                "rank": 3,
+                "answer": "Turkish forces to aid in the destruction of the Armenians",
+                "confidence": 0.1976
+            },
+            {
+                "rank": 4,
+                "answer": "Armenians",
+                "confidence": 0.0598
+            },
+            {
+                "rank": 5,
+                "answer": "the Armenians",
+                "confidence": 0.003
+            }
+        ]
+    },
+    {
+        "id": "q_2",
+        "question": "When did Robert Crispin go up against the Turks?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "1060s",
+            "In the 1060s",
+            "In the 1060s"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "1060s",
+                "confidence": 0.5177
+            },
+            {
+                "rank": 2,
+                "answer": "the 1060s",
+                "confidence": 0.244
+            },
+            {
+                "rank": 3,
+                "answer": "In the 1060s",
+                "confidence": 0.1598
+            },
+            {
+                "rank": 4,
+                "answer": "1060",
+                "confidence": 0.0076
+            },
+            {
+                "rank": 5,
+                "answer": "the 1060",
+                "confidence": 0.0036
+            }
+        ]
+    },
+    {
+        "id": "q_3",
+        "question": "Who did Rollo sign the treaty of Saint-Clair-sur-Epte with?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "King Charles III",
+            "King Charles III",
+            "King Charles III"
+        ],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.8516
+            },
+            {
+                "rank": 2,
+                "answer": "King Charles III of West Francia",
+                "confidence": 0.0018
+            },
+            {
+                "rank": 3,
+                "answer": "King Charles III",
+                "confidence": 0.001
+            },
+            {
+                "rank": 4,
+                "answer": "King Charles III of West Francia and the famed Viking ruler Rollo",
+                "confidence": 0.0008
+            },
+            {
+                "rank": 5,
+                "answer": "Charles III of West Francia",
+                "confidence": 0.0002
+            }
+        ]
+    },
+    {
+        "id": "q_4",
+        "question": "What century did the Normans first gain their separate identity?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "10th century",
+            "the first half of the 10th century",
+            "10th",
+            "10th"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "10th",
+                "confidence": 0.6736
+            },
+            {
+                "rank": 2,
+                "answer": "10th century",
+                "confidence": 0.2098
+            },
+            {
+                "rank": 3,
+                "answer": "the 10th",
+                "confidence": 0.0466
+            },
+            {
+                "rank": 4,
+                "answer": "the 10th century",
+                "confidence": 0.0145
+            },
+            {
+                "rank": 5,
+                "answer": "first half of the 10th",
+                "confidence": 0.0088
+            }
+        ]
+    },
+    {
+        "id": "q_5",
+        "question": "Who adopted the fuedel doctrines of the Normans?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "the rest of France",
+                "confidence": 0.1416
+            },
+            {
+                "rank": 2,
+                "answer": "Unanswerable",
+                "confidence": 0.1178
+            },
+            {
+                "rank": 3,
+                "answer": "rest of France",
+                "confidence": 0.083
+            },
+            {
+                "rank": 4,
+                "answer": "The Normans thereafter adopted the growing feudal doctrines of the rest of France",
+                "confidence": 0.0465
+            },
+            {
+                "rank": 5,
+                "answer": "France",
+                "confidence": 0.042
+            }
+        ]
+    },
+    {
+        "id": "q_6",
+        "question": "What is France a region of?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.8108
+            },
+            {
+                "rank": 2,
+                "answer": "Normandy",
+                "confidence": 0.0045
+            },
+            {
+                "rank": 3,
+                "answer": "Normans",
+                "confidence": 0.0002
+            },
+            {
+                "rank": 4,
+                "answer": "The Normans",
+                "confidence": 0.0002
+            },
+            {
+                "rank": 5,
+                "answer": "West Francia",
+                "confidence": 0.0001
+            }
+        ]
+    },
+    {
+        "id": "q_7",
+        "question": "When was the Latin version of the word Norman first recorded?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "9th century",
+            "9th century",
+            "9th century"
+        ],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "9th century",
+                "confidence": 0.7956
+            },
+            {
+                "rank": 2,
+                "answer": "Medieval Latin, 9th century",
+                "confidence": 0.0169
+            },
+            {
+                "rank": 3,
+                "answer": "9th century)",
+                "confidence": 0.0073
+            },
+            {
+                "rank": 4,
+                "answer": "9th",
+                "confidence": 0.0068
+            },
+            {
+                "rank": 5,
+                "answer": "Unanswerable",
+                "confidence": 0.0059
+            }
+        ]
+    },
+    {
+        "id": "q_8",
+        "question": "What type of major impact did the Norman dynasty have on modern Europe?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.9927
+            },
+            {
+                "rank": 2,
+                "answer": "political, cultural and military",
+                "confidence": 0.0
+            },
+            {
+                "rank": 3,
+                "answer": "political, cultural and military impact",
+                "confidence": 0.0
+            },
+            {
+                "rank": 4,
+                "answer": "major political, cultural and military",
+                "confidence": 0.0
+            },
+            {
+                "rank": 5,
+                "answer": "cultural and military",
+                "confidence": 0.0
+            }
+        ]
+    },
+    {
+        "id": "q_9",
+        "question": "What was one of the Norman's major exports?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "fighting horsemen",
+            "fighting horsemen",
+            "fighting horsemen"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "fighting horsemen",
+                "confidence": 0.9212
+            },
+            {
+                "rank": 2,
+                "answer": "horsemen",
+                "confidence": 0.0489
+            },
+            {
+                "rank": 3,
+                "answer": "fighting horsemen for more than a generation.",
+                "confidence": 0.002
+            },
+            {
+                "rank": 4,
+                "answer": "exporting fighting horsemen",
+                "confidence": 0.0019
+            },
+            {
+                "rank": 5,
+                "answer": "fighting",
+                "confidence": 0.0009
+            }
+        ]
+    },
+    {
+        "id": "q_10",
+        "question": "Who assimilted the Roman language?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.9177
+            },
+            {
+                "rank": 2,
+                "answer": "The Normans",
+                "confidence": 0.0007
+            },
+            {
+                "rank": 3,
+                "answer": "Normans",
+                "confidence": 0.0003
+            },
+            {
+                "rank": 4,
+                "answer": "Norman dynasty",
+                "confidence": 0.0
+            },
+            {
+                "rank": 5,
+                "answer": "The Norman dynasty",
+                "confidence": 0.0
+            }
+        ]
+    },
+    {
+        "id": "q_11",
+        "question": "What was the name of the Norman castle?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Afranji",
+            "Afranji",
+            "Afranji"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Afranji",
+                "confidence": 0.9241
+            },
+            {
+                "rank": 2,
+                "answer": "Afranji, meaning \"Franks.\"",
+                "confidence": 0.0307
+            },
+            {
+                "rank": 3,
+                "answer": ": Afranji",
+                "confidence": 0.0051
+            },
+            {
+                "rank": 4,
+                "answer": "Afranji,",
+                "confidence": 0.0045
+            },
+            {
+                "rank": 5,
+                "answer": "Afranji, meaning \"Franks",
+                "confidence": 0.0014
+            }
+        ]
+    },
+    {
+        "id": "q_12",
+        "question": "What river originally bounded the Duchy",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Seine",
+            "Epte",
+            "Seine"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Seine",
+                "confidence": 0.1541
+            },
+            {
+                "rank": 2,
+                "answer": "river Seine",
+                "confidence": 0.0572
+            },
+            {
+                "rank": 3,
+                "answer": "the Seine",
+                "confidence": 0.0271
+            },
+            {
+                "rank": 4,
+                "answer": "the river Seine",
+                "confidence": 0.0242
+            },
+            {
+                "rank": 5,
+                "answer": "Epte",
+                "confidence": 0.0198
+            }
+        ]
+    },
+    {
+        "id": "q_13",
+        "question": "Who was the Norse leader?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Rollo",
+            "Rollo",
+            "Rollo",
+            "Rollo"
+        ],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.2856
+            },
+            {
+                "rank": 2,
+                "answer": "Rollo",
+                "confidence": 0.2106
+            },
+            {
+                "rank": 3,
+                "answer": "Rollo, agreed to swear fealty to King Charles III",
+                "confidence": 0.0014
+            },
+            {
+                "rank": 4,
+                "answer": "their leader Rollo",
+                "confidence": 0.0001
+            },
+            {
+                "rank": 5,
+                "answer": "leader Rollo",
+                "confidence": 0.0001
+            }
+        ]
+    },
+    {
+        "id": "q_14",
+        "question": "What did the French promises to protect Rollo and his men from?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Viking incursions",
+                "confidence": 0.52
+            },
+            {
+                "rank": 2,
+                "answer": "further Viking incursions",
+                "confidence": 0.3773
+            },
+            {
+                "rank": 3,
+                "answer": "Viking incursions.",
+                "confidence": 0.0045
+            },
+            {
+                "rank": 4,
+                "answer": "protection against further Viking incursions",
+                "confidence": 0.0036
+            },
+            {
+                "rank": 5,
+                "answer": "further Viking incursions.",
+                "confidence": 0.0033
+            }
+        ]
+    },
+    {
+        "id": "q_15",
+        "question": "Who established a treaty with King Charles the third of France?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.9375
+            },
+            {
+                "rank": 2,
+                "answer": "Rollo",
+                "confidence": 0.0006
+            },
+            {
+                "rank": 3,
+                "answer": "King Charles III of West Francia and the famed Viking ruler Rollo",
+                "confidence": 0.0
+            },
+            {
+                "rank": 4,
+                "answer": "Saint-Clair-sur-Epte",
+                "confidence": 0.0
+            },
+            {
+                "rank": 5,
+                "answer": "the famed Viking ruler Rollo",
+                "confidence": 0.0
+            }
+        ]
+    },
+    {
+        "id": "q_16",
+        "question": "When was the Duchy of Normandy founded?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "911",
+            "911",
+            "911"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "911",
+                "confidence": 0.9647
+            },
+            {
+                "rank": 2,
+                "answer": "in 911",
+                "confidence": 0.0132
+            },
+            {
+                "rank": 3,
+                "answer": "began in 911",
+                "confidence": 0.0019
+            },
+            {
+                "rank": 4,
+                "answer": "The Duchy of Normandy, which began in 911",
+                "confidence": 0.0016
+            },
+            {
+                "rank": 5,
+                "answer": "911 as a fiefdom",
+                "confidence": 0.0009
+            }
+        ]
+    },
+    {
+        "id": "q_17",
+        "question": "What were the origins of the Raouliii family?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Norman mercenary",
+            "an Italo-Norman named Raoul",
+            "descended from an Italo-Norman named Raoul"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Italo-Norman named Raoul",
+                "confidence": 0.2331
+            },
+            {
+                "rank": 2,
+                "answer": "an Italo-Norman named Raoul",
+                "confidence": 0.1713
+            },
+            {
+                "rank": 3,
+                "answer": "Italo-Norman",
+                "confidence": 0.093
+            },
+            {
+                "rank": 4,
+                "answer": "an Italo-Norman",
+                "confidence": 0.0684
+            },
+            {
+                "rank": 5,
+                "answer": "descended from an Italo-Norman named Raoul",
+                "confidence": 0.0602
+            }
+        ]
+    },
+    {
+        "id": "q_18",
+        "question": "When was the French version of the word Norman first recorded?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.9331
+            },
+            {
+                "rank": 2,
+                "answer": "9th century",
+                "confidence": 0.0005
+            },
+            {
+                "rank": 3,
+                "answer": "Medieval Latin, 9th century",
+                "confidence": 0.0002
+            },
+            {
+                "rank": 4,
+                "answer": "in Medieval Latin, 9th century",
+                "confidence": 0.0
+            },
+            {
+                "rank": 5,
+                "answer": "Medieval Latin",
+                "confidence": 0.0
+            }
+        ]
+    },
+    {
+        "id": "q_19",
+        "question": "In what country is Normandy located?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "France",
+            "France",
+            "France",
+            "France"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "France",
+                "confidence": 0.9821
+            },
+            {
+                "rank": 2,
+                "answer": "a region in France",
+                "confidence": 0.0011
+            },
+            {
+                "rank": 3,
+                "answer": "region in France",
+                "confidence": 0.0005
+            },
+            {
+                "rank": 4,
+                "answer": "France.",
+                "confidence": 0.0005
+            },
+            {
+                "rank": 5,
+                "answer": "in France",
+                "confidence": 0.0004
+            }
+        ]
+    },
+    {
+        "id": "q_20",
+        "question": "What did maternal Old Norse traditions merge with?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.9809
+            },
+            {
+                "rank": 2,
+                "answer": "Catholicism (Christianity) and the Gallo-Romance",
+                "confidence": 0.0
+            },
+            {
+                "rank": 3,
+                "answer": "Catholicism",
+                "confidence": 0.0
+            },
+            {
+                "rank": 4,
+                "answer": "Catholicism (Christianity) and the Gallo-Romance language",
+                "confidence": 0.0
+            },
+            {
+                "rank": 5,
+                "answer": "Frankish heritage with Old Norse traditions and customs",
+                "confidence": 0.0
+            }
+        ]
+    },
+    {
+        "id": "q_21",
+        "question": "When did Herve serve as a Byzantine general?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "1050s",
+            "in the 1050s",
+            "in the 1050s"
+        ],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "1050s",
+                "confidence": 0.5134
+            },
+            {
+                "rank": 2,
+                "answer": "the 1050s",
+                "confidence": 0.2117
+            },
+            {
+                "rank": 3,
+                "answer": "in the 1050s",
+                "confidence": 0.0643
+            },
+            {
+                "rank": 4,
+                "answer": "Unanswerable",
+                "confidence": 0.0113
+            },
+            {
+                "rank": 5,
+                "answer": "1050",
+                "confidence": 0.001
+            }
+        ]
+    },
+    {
+        "id": "q_22",
+        "question": "What principality did William the conquerer found?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.9878
+            },
+            {
+                "rank": 2,
+                "answer": "Kingdom of Sicily",
+                "confidence": 0.0
+            },
+            {
+                "rank": 3,
+                "answer": "Sicily",
+                "confidence": 0.0
+            },
+            {
+                "rank": 4,
+                "answer": "the Kingdom of Sicily",
+                "confidence": 0.0
+            },
+            {
+                "rank": 5,
+                "answer": "England",
+                "confidence": 0.0
+            }
+        ]
+    },
+    {
+        "id": "q_23",
+        "question": "Who entered Italy soon after the Byzantine Empire?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "the Normans",
+                "confidence": 0.3937
+            },
+            {
+                "rank": 2,
+                "answer": "Normans",
+                "confidence": 0.3768
+            },
+            {
+                "rank": 3,
+                "answer": "Unanswerable",
+                "confidence": 0.0113
+            },
+            {
+                "rank": 4,
+                "answer": "the Normans began to enter Italy",
+                "confidence": 0.0085
+            },
+            {
+                "rank": 5,
+                "answer": "Normans began to enter Italy",
+                "confidence": 0.0081
+            }
+        ]
+    },
+    {
+        "id": "q_24",
+        "question": "What Viking groups were conquered by Rollo?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.0149
+            },
+            {
+                "rank": 2,
+                "answer": "Danes, Norwegians, Norse\u2013Gaels",
+                "confidence": 0.0102
+            },
+            {
+                "rank": 3,
+                "answer": "Danes, Norwegians",
+                "confidence": 0.0065
+            },
+            {
+                "rank": 4,
+                "answer": "Danes",
+                "confidence": 0.0037
+            },
+            {
+                "rank": 5,
+                "answer": "Norwegians, Norse\u2013Gaels, Orkney Vikings",
+                "confidence": 0.002
+            }
+        ]
+    },
+    {
+        "id": "q_25",
+        "question": "Who was famed for their Christian spirit?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.809
+            },
+            {
+                "rank": 2,
+                "answer": "The Normans",
+                "confidence": 0.0073
+            },
+            {
+                "rank": 3,
+                "answer": "Normans",
+                "confidence": 0.002
+            },
+            {
+                "rank": 4,
+                "answer": "The Normans were famed for their martial spirit",
+                "confidence": 0.0
+            },
+            {
+                "rank": 5,
+                "answer": "The Normans were",
+                "confidence": 0.0
+            }
+        ]
+    },
+    {
+        "id": "q_26",
+        "question": "When did the Frankish identity emerge?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.9975
+            },
+            {
+                "rank": 2,
+                "answer": "first half of the 10th century",
+                "confidence": 0.0
+            },
+            {
+                "rank": 3,
+                "answer": "10th century",
+                "confidence": 0.0
+            },
+            {
+                "rank": 4,
+                "answer": "the first half of the 10th century",
+                "confidence": 0.0
+            },
+            {
+                "rank": 5,
+                "answer": "the 10th century",
+                "confidence": 0.0
+            }
+        ]
+    },
+    {
+        "id": "q_27",
+        "question": "Who ruined Roussel de Bailleul's plans for an independent state?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Alexius Komnenos",
+            "Alexius Komnenos",
+            "Alexius Komnenos"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Alexius Komnenos",
+                "confidence": 0.6157
+            },
+            {
+                "rank": 2,
+                "answer": "Byzantine general Alexius Komnenos",
+                "confidence": 0.1938
+            },
+            {
+                "rank": 3,
+                "answer": "the Byzantine general Alexius Komnenos",
+                "confidence": 0.1242
+            },
+            {
+                "rank": 4,
+                "answer": "general Alexius Komnenos",
+                "confidence": 0.0147
+            },
+            {
+                "rank": 5,
+                "answer": "Alexius Komnenos.",
+                "confidence": 0.0038
+            }
+        ]
+    },
+    {
+        "id": "q_28",
+        "question": "Who was the leader when the Franks entered the Euphrates valley?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Oursel",
+            "Oursel",
+            "Oursel"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Oursel",
+                "confidence": 0.7365
+            },
+            {
+                "rank": 2,
+                "answer": "A Norman named Oursel",
+                "confidence": 0.142
+            },
+            {
+                "rank": 3,
+                "answer": "Norman named Oursel",
+                "confidence": 0.0517
+            },
+            {
+                "rank": 4,
+                "answer": "A Norman",
+                "confidence": 0.0053
+            },
+            {
+                "rank": 5,
+                "answer": "named Oursel",
+                "confidence": 0.0022
+            }
+        ]
+    },
+    {
+        "id": "q_29",
+        "question": "What was replace with the Norse religion?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.3238
+            },
+            {
+                "rank": 2,
+                "answer": "Catholicism",
+                "confidence": 0.0795
+            },
+            {
+                "rank": 3,
+                "answer": "Old Norse language with Catholicism",
+                "confidence": 0.0181
+            },
+            {
+                "rank": 4,
+                "answer": "Old Norse language",
+                "confidence": 0.0113
+            },
+            {
+                "rank": 5,
+                "answer": "Catholicism (Christianity)",
+                "confidence": 0.0035
+            }
+        ]
+    },
+    {
+        "id": "q_30",
+        "question": "What was one of the Norman's major imports?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "fighting horsemen",
+                "confidence": 0.8273
+            },
+            {
+                "rank": 2,
+                "answer": "horsemen",
+                "confidence": 0.127
+            },
+            {
+                "rank": 3,
+                "answer": "exporting fighting horsemen",
+                "confidence": 0.0018
+            },
+            {
+                "rank": 4,
+                "answer": "fighting horsemen for more than a generation.",
+                "confidence": 0.0013
+            },
+            {
+                "rank": 5,
+                "answer": "fighting",
+                "confidence": 0.0004
+            }
+        ]
+    },
+    {
+        "id": "q_31",
+        "question": "when did Nors encampments ivolve into destructive incursions?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "10th century",
+                "confidence": 0.1824
+            },
+            {
+                "rank": 2,
+                "answer": "Unanswerable",
+                "confidence": 0.091
+            },
+            {
+                "rank": 3,
+                "answer": "the 10th century",
+                "confidence": 0.0874
+            },
+            {
+                "rank": 4,
+                "answer": "In the course of the 10th century",
+                "confidence": 0.08
+            },
+            {
+                "rank": 5,
+                "answer": "the course of the 10th century",
+                "confidence": 0.0505
+            }
+        ]
+    },
+    {
+        "id": "q_32",
+        "question": "Who ruled the country of Normandy?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Richard I of Normandy",
+                "confidence": 0.6032
+            },
+            {
+                "rank": 2,
+                "answer": "Richard I",
+                "confidence": 0.3512
+            },
+            {
+                "rank": 3,
+                "answer": "under Richard I of Normandy",
+                "confidence": 0.0053
+            },
+            {
+                "rank": 4,
+                "answer": "under Richard I",
+                "confidence": 0.0031
+            },
+            {
+                "rank": 5,
+                "answer": "Richard",
+                "confidence": 0.0009
+            }
+        ]
+    },
+    {
+        "id": "q_33",
+        "question": "What language replaced the Gallo-Romance language?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.4833
+            },
+            {
+                "rank": 2,
+                "answer": "Catholicism",
+                "confidence": 0.0232
+            },
+            {
+                "rank": 3,
+                "answer": "Norman",
+                "confidence": 0.0064
+            },
+            {
+                "rank": 4,
+                "answer": "Old Norse traditions and customs to synthesize a unique \"Norman",
+                "confidence": 0.002
+            },
+            {
+                "rank": 5,
+                "answer": "Catholicism (Christianity",
+                "confidence": 0.0018
+            }
+        ]
+    },
+    {
+        "id": "q_34",
+        "question": "Who upon arriving gave the original viking settlers a common identity?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Rollo",
+            "Rollo",
+            "Rollo"
+        ],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.2298
+            },
+            {
+                "rank": 2,
+                "answer": "no foreign settlers",
+                "confidence": 0.0291
+            },
+            {
+                "rank": 3,
+                "answer": "almost no foreign settlers",
+                "confidence": 0.0168
+            },
+            {
+                "rank": 4,
+                "answer": "foreign settlers",
+                "confidence": 0.0151
+            },
+            {
+                "rank": 5,
+                "answer": "pagii, where the population remained about the same with almost no foreign settlers",
+                "confidence": 0.0078
+            }
+        ]
+    },
+    {
+        "id": "q_35",
+        "question": "Who did the Normans fight in Italy?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.1082
+            },
+            {
+                "rank": 2,
+                "answer": "Seljuk Turks",
+                "confidence": 0.0588
+            },
+            {
+                "rank": 3,
+                "answer": "the Seljuk Turks",
+                "confidence": 0.0461
+            },
+            {
+                "rank": 4,
+                "answer": "the Pechenegs, the Bulgars",
+                "confidence": 0.0109
+            },
+            {
+                "rank": 5,
+                "answer": "Pechenegs, the Bulgars",
+                "confidence": 0.0092
+            }
+        ]
+    },
+    {
+        "id": "q_36",
+        "question": "Who's arristocracy eventually served as avid Crusaders?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.9071
+            },
+            {
+                "rank": 2,
+                "answer": "Bohemund I",
+                "confidence": 0.0004
+            },
+            {
+                "rank": 3,
+                "answer": "Italo-Norman prince Bohemund I",
+                "confidence": 0.0002
+            },
+            {
+                "rank": 4,
+                "answer": "Bohemund I and the Anglo-Norman king Richard the Lion-Heart",
+                "confidence": 0.0001
+            },
+            {
+                "rank": 5,
+                "answer": "prince Bohemund I",
+                "confidence": 0.0
+            }
+        ]
+    },
+    {
+        "id": "q_37",
+        "question": "From which countries did the Norse originate?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Denmark, Iceland and Norway",
+            "Denmark, Iceland and Norway",
+            "Denmark, Iceland and Norway",
+            "Denmark, Iceland and Norway"
+        ],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Denmark, Iceland and Norway",
+                "confidence": 0.483
+            },
+            {
+                "rank": 2,
+                "answer": "Unanswerable",
+                "confidence": 0.0872
+            },
+            {
+                "rank": 3,
+                "answer": "Iceland and Norway",
+                "confidence": 0.0021
+            },
+            {
+                "rank": 4,
+                "answer": "Denmark",
+                "confidence": 0.0016
+            },
+            {
+                "rank": 5,
+                "answer": "Denmark, Iceland",
+                "confidence": 0.0012
+            }
+        ]
+    },
+    {
+        "id": "q_38",
+        "question": "Who did King Charles III swear fealty to?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.9904
+            },
+            {
+                "rank": 2,
+                "answer": "King Charles III of West Francia",
+                "confidence": 0.0
+            },
+            {
+                "rank": 3,
+                "answer": "West Francia",
+                "confidence": 0.0
+            },
+            {
+                "rank": 4,
+                "answer": "King Charles III",
+                "confidence": 0.0
+            },
+            {
+                "rank": 5,
+                "answer": "Charles III of West Francia",
+                "confidence": 0.0
+            }
+        ]
+    },
+    {
+        "id": "q_39",
+        "question": "What treaty was established in the 9th century?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.9989
+            },
+            {
+                "rank": 2,
+                "answer": "Saint-Clair-sur-Epte",
+                "confidence": 0.0
+            },
+            {
+                "rank": 3,
+                "answer": "treaty of Saint-Clair-sur-Epte",
+                "confidence": 0.0
+            },
+            {
+                "rank": 4,
+                "answer": "the treaty of Saint-Clair-sur-Epte",
+                "confidence": 0.0
+            },
+            {
+                "rank": 5,
+                "answer": "Clair-sur-Epte",
+                "confidence": 0.0
+            }
+        ]
+    },
+    {
+        "id": "q_40",
+        "question": "Who was the duke in the battle of Hastings?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "William the Conqueror",
+            "William the Conqueror",
+            "William the Conqueror"
+        ],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "William the Conqueror",
+                "confidence": 0.6195
+            },
+            {
+                "rank": 2,
+                "answer": "Unanswerable",
+                "confidence": 0.0428
+            },
+            {
+                "rank": 3,
+                "answer": "William the Conqueror,",
+                "confidence": 0.0024
+            },
+            {
+                "rank": 4,
+                "answer": "Conqueror",
+                "confidence": 0.0011
+            },
+            {
+                "rank": 5,
+                "answer": "the Conqueror",
+                "confidence": 0.0005
+            }
+        ]
+    },
+    {
+        "id": "q_41",
+        "question": "What name comes from the English words Normans/Normanz?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.9799
+            },
+            {
+                "rank": 2,
+                "answer": "Normans",
+                "confidence": 0.0
+            },
+            {
+                "rank": 3,
+                "answer": "\"Normans",
+                "confidence": 0.0
+            },
+            {
+                "rank": 4,
+                "answer": "Normans\"",
+                "confidence": 0.0
+            },
+            {
+                "rank": 5,
+                "answer": "\"Normans\"",
+                "confidence": 0.0
+            }
+        ]
+    },
+    {
+        "id": "q_42",
+        "question": "Who ruled the duchy of Normandy",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Richard I",
+            "Richard I",
+            "Richard I"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Richard I of Normandy",
+                "confidence": 0.8217
+            },
+            {
+                "rank": 2,
+                "answer": "Richard I",
+                "confidence": 0.0914
+            },
+            {
+                "rank": 3,
+                "answer": "under Richard I of Normandy",
+                "confidence": 0.0256
+            },
+            {
+                "rank": 4,
+                "answer": "under Richard I",
+                "confidence": 0.0028
+            },
+            {
+                "rank": 5,
+                "answer": "Richard I of Normandy was forged into a cohesive and formidable principality",
+                "confidence": 0.002
+            }
+        ]
+    },
+    {
+        "id": "q_43",
+        "question": "What is the original meaning of the word Norman?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Viking",
+            "Norseman, Viking",
+            "Norseman, Viking"
+        ],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Norseman, Viking",
+                "confidence": 0.0467
+            },
+            {
+                "rank": 2,
+                "answer": "Unanswerable",
+                "confidence": 0.0313
+            },
+            {
+                "rank": 3,
+                "answer": "Viking",
+                "confidence": 0.02
+            },
+            {
+                "rank": 4,
+                "answer": "\"Norseman, Viking",
+                "confidence": 0.0182
+            },
+            {
+                "rank": 5,
+                "answer": "Nortmann \"Northman\"",
+                "confidence": 0.0107
+            }
+        ]
+    },
+    {
+        "id": "q_44",
+        "question": "What was the Norman religion?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Catholicism",
+            "Catholicism",
+            "Catholicism"
+        ],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.6835
+            },
+            {
+                "rank": 2,
+                "answer": "Norse",
+                "confidence": 0.0131
+            },
+            {
+                "rank": 3,
+                "answer": "Norse religion",
+                "confidence": 0.0049
+            },
+            {
+                "rank": 4,
+                "answer": "Norse religion and Old Norse language with Catholicism",
+                "confidence": 0.0015
+            },
+            {
+                "rank": 5,
+                "answer": "Norse religion and Old Norse language with Catholicism (Christianity",
+                "confidence": 0.0013
+            }
+        ]
+    },
+    {
+        "id": "q_45",
+        "question": "What part of France were the Normans located?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "north",
+            "the north",
+            "north"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "north",
+                "confidence": 0.6452
+            },
+            {
+                "rank": 2,
+                "answer": "the north",
+                "confidence": 0.1789
+            },
+            {
+                "rank": 3,
+                "answer": "north of France",
+                "confidence": 0.1065
+            },
+            {
+                "rank": 4,
+                "answer": "the north of France",
+                "confidence": 0.0295
+            },
+            {
+                "rank": 5,
+                "answer": "in the north",
+                "confidence": 0.006
+            }
+        ]
+    },
+    {
+        "id": "q_46",
+        "question": "Who was the Normans' main enemy in Italy, the Byzantine Empire and Armenia?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Seljuk Turks",
+            "the Pechenegs, the Bulgars, and especially the Seljuk Turks",
+            "the Seljuk Turks"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "the Pechenegs",
+                "confidence": 0.199
+            },
+            {
+                "rank": 2,
+                "answer": "Pechenegs",
+                "confidence": 0.1373
+            },
+            {
+                "rank": 3,
+                "answer": "the Seljuk Turks",
+                "confidence": 0.0404
+            },
+            {
+                "rank": 4,
+                "answer": "Seljuk Turks",
+                "confidence": 0.0356
+            },
+            {
+                "rank": 5,
+                "answer": "the Pechenegs, the Bulgars",
+                "confidence": 0.0352
+            }
+        ]
+    },
+    {
+        "id": "q_47",
+        "question": "When were the Normans in Normandy?",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "10th and 11th centuries",
+            "in the 10th and 11th centuries",
+            "10th and 11th centuries",
+            "10th and 11th centuries"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "10th and 11th centuries",
+                "confidence": 0.6214
+            },
+            {
+                "rank": 2,
+                "answer": "the 10th and 11th centuries",
+                "confidence": 0.2012
+            },
+            {
+                "rank": 3,
+                "answer": "in the 10th and 11th centuries",
+                "confidence": 0.0777
+            },
+            {
+                "rank": 4,
+                "answer": "11th centuries",
+                "confidence": 0.0246
+            },
+            {
+                "rank": 5,
+                "answer": "10th and 11th",
+                "confidence": 0.0055
+            }
+        ]
+    },
+    {
+        "id": "q_48",
+        "question": "What religion were the Normans",
+        "gold_is_impossible": false,
+        "gold_answers": [
+            "Catholic",
+            "Catholic orthodoxy",
+            "Catholic"
+        ],
+        "model_is_unanswerable": false,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Christian",
+                "confidence": 0.6696
+            },
+            {
+                "rank": 2,
+                "answer": "Christian piety",
+                "confidence": 0.1318
+            },
+            {
+                "rank": 3,
+                "answer": "Christian piety, becoming exponents of the Catholic",
+                "confidence": 0.0445
+            },
+            {
+                "rank": 4,
+                "answer": "The Normans were famed for their martial spirit and eventually for their Christian",
+                "confidence": 0.027
+            },
+            {
+                "rank": 5,
+                "answer": "their Christian",
+                "confidence": 0.0096
+            }
+        ]
+    },
+    {
+        "id": "q_49",
+        "question": "When did Rollo begin to arrive in Normandy?",
+        "gold_is_impossible": true,
+        "gold_answers": [],
+        "model_is_unanswerable": true,
+        "predictions": [
+            {
+                "rank": 1,
+                "answer": "Unanswerable",
+                "confidence": 0.9033
+            },
+            {
+                "rank": 2,
+                "answer": "880s",
+                "confidence": 0.0009
+            },
+            {
+                "rank": 3,
+                "answer": "the 880s",
+                "confidence": 0.0007
+            },
+            {
+                "rank": 4,
+                "answer": "in the 880s",
+                "confidence": 0.0003
+            },
+            {
+                "rank": 5,
+                "answer": "Earlier Viking settlers had begun arriving in the 880s",
+                "confidence": 0.0
+            }
+        ]
+    }
+]

@@ -1,0 +1,72 @@
+[
+    {
+        "id": "q_0",
+        "question": "Who gave their name to Normandy in the 1000's and 1100's",
+        "generated_answer": "The Normans",
+        "faithfulness_score": 5,
+        "relevance_score": 3
+    },
+    {
+        "id": "q_1",
+        "question": "Who did the Normans team up with in Anatolia?",
+        "generated_answer": "Turkish forces",
+        "faithfulness_score": 5,
+        "relevance_score": 4
+    },
+    {
+        "id": "q_2",
+        "question": "When did Robert Crispin go up against the Turks?",
+        "generated_answer": "In the 1060s.",
+        "faithfulness_score": 5,
+        "relevance_score": 4
+    },
+    {
+        "id": "q_3",
+        "question": "Who did Rollo sign the treaty of Saint-Clair-sur-Epte with?",
+        "generated_answer": "King Charles III of West Francia",
+        "faithfulness_score": 5,
+        "relevance_score": 5
+    },
+    {
+        "id": "q_4",
+        "question": "What century did the Normans first gain their separate identity?",
+        "generated_answer": "The 10th century.",
+        "faithfulness_score": 5,
+        "relevance_score": 5
+    },
+    {
+        "id": "q_5",
+        "question": "Who adopted the fuedel doctrines of the Normans?",
+        "generated_answer": "Unanswerable",
+        "faithfulness_score": 5,
+        "relevance_score": 1
+    },
+    {
+        "id": "q_6",
+        "question": "What is France a region of?",
+        "generated_answer": "Unanswerable",
+        "faithfulness_score": 5,
+        "relevance_score": 3
+    },
+    {
+        "id": "q_7",
+        "question": "When was the Latin version of the word Norman first recorded?",
+        "generated_answer": "The Latin version of the word Norman was first recorded in the 9th century.",
+        "faithfulness_score": 5,
+        "relevance_score": 5
+    },
+    {
+        "id": "q_8",
+        "question": "What type of major impact did the Norman dynasty have on modern Europe?",
+        "generated_answer": "Unanswerable",
+        "faithfulness_score": 5,
+        "relevance_score": 1
+    },
+    {
+        "id": "q_9",
+        "question": "What was one of the Norman's major exports?",
+        "generated_answer": "Fighting horsemen",
+        "faithfulness_score": 5,
+        "relevance_score": 3
+    }
+]

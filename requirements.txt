@@ -1,5 +1,6 @@
 transformers==4.57.6
-datasets<4.0.0
+datasets>=4.0.0,<5.0.0
+huggingface-hub<1.0
 torch
 pandas
 matplotlib

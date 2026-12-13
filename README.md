@@ -13,7 +13,11 @@ The system is evaluated on a stratified sample of the **SQuAD v2.0** dataset, re
 
 ## 🏗️ System Architecture
 
-The pipeline is divided into two independent tracks, converging at the final evaluation phase.
+Here is the detailed data flow and component architecture of the system:
+
+![System Architecture](deliverables/architecture.png)
+
+*(Note: The graph above illustrates the separation of the Extractive and Generative pipelines and the specific scripts invoked at each step.)*
 
 ```mermaid
 graph TD
